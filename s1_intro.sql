@@ -1,3 +1,3 @@
 -- !preview conn=src_memdb()$con
 
-select * from penguins
+SELECT * FROM penguins;
